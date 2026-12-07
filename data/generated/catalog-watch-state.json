@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "unknownMeters": [],
+  "unknownMeters": [
+    "Premium Lakehouse Serverless Compute DBU",
+    "Premium Private Network Gateway Endpoint Gbps"
+  ],
   "rssGuids": [
     "https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse"
   ],
@@ -47,6 +50,8 @@
     "https://www.databricks.com/product/spark",
     "https://www.databricks.com/product/startups",
     "https://www.databricks.com/product/startups-old",
-    "https://www.databricks.com/product/unity-catalog"
+    "https://www.databricks.com/product/unity-catalog",
+    "https://www.databricks.com/product/ai-runtime",
+    "https://www.databricks.com/product/genie-old"
   ]
 }
