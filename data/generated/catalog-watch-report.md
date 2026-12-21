@@ -1,8 +1,8 @@
 # Product catalog watch
 
-Catalog `2026-10-17.1`. This report is estimates and public list signals, not a quote.
+Catalog `2026-10-19.1`. This report is estimates and public list signals, not a quote.
 
-Live check: Azure Retail Prices for every rate-card region, and the Databricks RSS feed.
+Live check: Azure Retail Prices request failed. The previous meter list was kept.
 
 ## Stale manual sources
 
@@ -14,4 +14,4 @@ None beyond the known meter list. Photon, free-trial, and POC meters are ignored
 
 ## Release-note and blog titles that may be billable
 
-- [Transactions are Generally Available, advancing warehousing on the Lakehouse](https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse)
+- [The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs](https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms)
